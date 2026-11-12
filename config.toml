@@ -139,8 +139,13 @@ track-default-bookmark-on-clone = true
 p4merge.merge-args = ["$base", "$left", "$right", "$output"]
 
 [remotes.origin]
-auto-track-bookmarks = "*"
-auto-track-created-bookmarks = "*"
+auto-track-bookmarks = 'glob:"*" ~ glob:"private/*"'
+
+[remotes.private]
+auto-track-bookmarks = 'glob:"private/*"'
+
+[remotes.upstream]
+auto-track-bookmarks = 'exact:"main" | exact:"master" | exact:"trunk"'
 
 [revset-aliases]
 "imm_parents(x)" = "heads(ancestors(immutable()..x, 2))"
