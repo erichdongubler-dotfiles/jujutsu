@@ -91,6 +91,7 @@ wip = ["mut", "--revisions=working_copies()"]
 "erichdongubler_dash_fluff" = "bright black"
 "git_head" = { fg = "cyan", bold = true }
 "git_refs" = "green"
+"graph" = "bright black"
 "tag" = { fg = "yellow", bold = true }
 "tags" = { fg = "yellow", bold = true }
 "author timestamp" = "green"
