@@ -1,4 +1,4 @@
-"$schema" = "https://jj-vcs.github.io/jj/latest/config-schema.json"
+#:schema https://jj-vcs.github.io/jj/latest/config-schema.json
 
 # # Template for `watchman` repository usage, if needed.
 # fsmonitor.backend = "watchman"
